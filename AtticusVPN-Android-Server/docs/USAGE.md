@@ -1,8 +1,8 @@
-# STABLE 0.6.0 使用入口
+# AtticusVPN 0.6.2 使用入口
 
 新版底部为主页、设备、IP 信息；配置移至设置 → VPN 设置。主页显示状态和流量，启停仍只控制标准 WireGuard。设置还提供当前运行日志、13 种语言和锁屏后台运行引导。
 
-安装前先阅读[发布渠道](RELEASE-CHANNELS.md)：[v.0.6.0 Release](https://github.com/zeejoy/AtticusVPN/releases/tag/v.0.6.0) 已提供原证书签名的[正式 APK](https://github.com/zeejoy/AtticusVPN/releases/download/v.0.6.0/AtticusVPN-Server-v0.6.0.apk)，要求 Android 7.0+（API 24+）。先核对[APK SHA-256](https://github.com/zeejoy/AtticusVPN/releases/download/v.0.6.0/SHA256SUMS-APK-STABLE-0.6.0.txt)及证书。仅自行构建的 UNSIGNED 包需要另行本地签名；TEST 调试包仅供独立测试。覆盖升级不要先卸载原正式应用或清空数据。详细日志隐私与保留规则见 [LOGGING.md](LOGGING.md)。
+安装前先阅读[发布渠道](RELEASE-CHANNELS.md)：[v.0.6.2 Release](https://github.com/zeejoy/AtticusVPN/releases/tag/v.0.6.2) 已提供原证书签名的[正式 APK](https://github.com/zeejoy/AtticusVPN/releases/download/v.0.6.2/AtticusVPN-Server-v0.6.2.apk)，要求 Android 7.0+（API 24+）。先核对[APK SHA-256](https://github.com/zeejoy/AtticusVPN/releases/download/v.0.6.2/SHA256SUMS-v0.6.2.txt)及证书。仅自行构建的 UNSIGNED 包需要另行本地签名；TEST 调试包仅供独立测试。覆盖升级不要先卸载原正式应用或清空数据。详细日志隐私与保留规则见 [LOGGING.md](LOGGING.md)。
 
 以下原有 WireGuard 配置、导出和安全规则继续适用；旧文档中的第三页连接设置入口改为“设置 → VPN 设置”。
 

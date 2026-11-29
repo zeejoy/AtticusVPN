@@ -1,6 +1,6 @@
 # AtticusVPN Android Server
 
-自托管的标准 WireGuard 安卓服务端。项目作者与公开署名：**TianzeL**。当前正式版为 0.6.1，最低 Android 7.0（API 24）。[Release](https://github.com/zeejoy/AtticusVPN/releases/tag/v.0.6.1) 提供源码和原证书签名的正式 APK。
+自托管的标准 WireGuard 安卓服务端。项目作者与公开署名：**TianzeL**。当前正式版为 0.6.2，最低 Android 7.0（API 24）。[Release](https://github.com/zeejoy/AtticusVPN/releases/tag/v.0.6.2) 提供源码和原证书签名的正式 APK。
 
 本仓库只发布现有 Android Server 功能的源码：安卓界面、纯 Java 核心、Go 用户态网络引擎、测试、界面素材及构建工具。
 不含 Windows/Android 客户端源码、Linux 服务端、私人签名、已有 APK/AAR、设备测试数据或未集成的 strongSwan 原生实验目录。
@@ -9,11 +9,11 @@
 
 ## 正式版与测试版
 
-0.6.1 沿用正式包名 `dev.lan.atticusvpn.server`，versionCode 从 20 增至 21。此前发布的正式版依次为 0.5.8 和 0.6.0。既有 1.x 构件均属于 TEST 测试版，不能通过数字大小判断正式版先后。STABLE 与 TEST 是发布渠道标识。
+0.6.2 沿用正式包名 `dev.lan.atticusvpn.server`，versionCode 从 21 增至 22，桌面名称为 `AtticusVPN`。手机 HTTPS 联网检测支持 IPv4 或 IPv6。此前正式版为 0.5.8、0.6.0 和 0.6.1。既有 1.x 构件属于 TEST 渠道。
 
 0.6.0 复用测试版的新主页、设备页和 IP 信息页；液态玻璃固定取自 **TEST 1.3.0 / e934d48**。VPN 配置迁至设置，增加当前运行日志、13 种语言和锁屏后台运行权限引导。保留正式 0.5.8 的 WireGuard、撤销设备、密钥清理和配置格式；本次不迁入 Atticus Link 或 IKEv2 服务。
 
-原签名由用户保管。[正式 APK](https://github.com/zeejoy/AtticusVPN/releases/download/v.0.6.1/AtticusVPN-Server-v0.6.1.apk) 与原 0.5.8 的签名证书一致，证书 SHA-256 为 `2ff3b123dbaa5350542e1ee3c2cc371dde487038db3553a35d5754126caeab32`。APK SHA-256 为 `9f32cd22bebe98b556d31d6ee19a3dae6597fc7289c2cf884d1a8f7707c65488`；非 Debug 包，通过 v2/v3 签名与 16 KiB 对齐校验。Release 同时保留源码、校验值与第三方许可/对应源码材料；源码标签与原源码附件不变。开发者自行构建的未签名 Release 与独立包名 Debug 均不能冒充正式安装包。签名校验见 [发布渠道](docs/RELEASE-CHANNELS.md)。
+原签名由用户保管。[正式 APK](https://github.com/zeejoy/AtticusVPN/releases/download/v.0.6.2/AtticusVPN-Server-v0.6.2.apk) 与原 0.5.8 的签名证书一致，证书 SHA-256 为 `2ff3b123dbaa5350542e1ee3c2cc371dde487038db3553a35d5754126caeab32`。APK SHA-256 为 `3732e336276bb2d2477be8bb4191ccda2df168473beb4959275b10a9fb2ce5a8`；非 Debug 包，通过 v2/v3 签名与 16 KiB 对齐校验。Release 同时保留源码、校验值与第三方许可/对应源码材料；源码标签与原源码附件不变。开发者自行构建的未签名 Release 与独立包名 Debug 均不能冒充正式安装包。签名校验见 [发布渠道](docs/RELEASE-CHANNELS.md)。
 
 2026-11-07 在 MI MAX 3（Android 10）上安装原 0.5.8、创建测试 Peer，再保留数据覆盖安装 0.6.0；安装成功、界面可打开，应用 UID、首次安装时间和测试 Peer 的名称、地址、启用状态、可导出状态保留。此检查使用新建测试配置；尚未验证既有生产配置的完整保留、服务器身份、真实 DDNS 设置、WireGuard 握手/转发、服务启停及持续后台运行，不能视为完整无损升级或公网验收。
 
@@ -89,9 +89,9 @@ APK 在 `app/build/outputs/apk/debug/app-debug.apk`。调试签名由你自己�
 
 ## 下载与贡献
 
-- [下载正式 APK：AtticusVPN-Server-v0.6.1.apk](https://github.com/zeejoy/AtticusVPN/releases/download/v.0.6.1/AtticusVPN-Server-v0.6.1.apk)，要求 **Android 7.0+（API 24+）**。
-- [v.0.6.1 Release 与发布说明](https://github.com/zeejoy/AtticusVPN/releases/tag/v.0.6.1)、[独立源码 ZIP](https://github.com/zeejoy/AtticusVPN/releases/download/v.0.6.1/AtticusVPN-Android-Server-v0.6.1-source.zip)及[版本标签源码](https://github.com/zeejoy/AtticusVPN/tree/v.0.6.1)。固定源码归档保留首次源码发布时的文档；当前发布状态以在线发布说明为准。
-- [APK SHA-256 校验文件](https://github.com/zeejoy/AtticusVPN/releases/download/v.0.6.1/SHA256SUMS-v0.6.1.txt)：`9f32cd22bebe98b556d31d6ee19a3dae6597fc7289c2cf884d1a8f7707c65488`。同一校验文件也列出了两个源码归档的摘要。
+- [下载正式 APK：AtticusVPN-Server-v0.6.2.apk](https://github.com/zeejoy/AtticusVPN/releases/download/v.0.6.2/AtticusVPN-Server-v0.6.2.apk)，要求 **Android 7.0+（API 24+）**。
+- [v.0.6.2 Release 与发布说明](https://github.com/zeejoy/AtticusVPN/releases/tag/v.0.6.2)、[独立源码 ZIP](https://github.com/zeejoy/AtticusVPN/releases/download/v.0.6.2/AtticusVPN-Android-Server-v0.6.2-source.zip)及[版本标签源码](https://github.com/zeejoy/AtticusVPN/tree/v.0.6.2)。固定源码归档保留首次源码发布时的文档；当前发布状态以在线发布说明为准。
+- [APK SHA-256 校验文件](https://github.com/zeejoy/AtticusVPN/releases/download/v.0.6.2/SHA256SUMS-v0.6.2.txt)：`3732e336276bb2d2477be8bb4191ccda2df168473beb4959275b10a9fb2ce5a8`。同一校验文件也列出了两个源码归档的摘要。
 
 正式 APK 已使用原证书签名；有限覆盖升级检查不代表生产配置全面无损保留、公网握手/转发、真实 DDNS、服务启停或长期锁屏后台验收。其他 Android 设备、公网 IPv6 和运营商网络兼容性仍待测试。网络与协议限制见上文，具体签名及升级范围见[发布渠道](docs/RELEASE-CHANNELS.md)。
 

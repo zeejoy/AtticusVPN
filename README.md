@@ -2,15 +2,15 @@
 
 **Turn your Android device into a self-hosted WireGuard VPN server.**
 
-AtticusVPN Android Server 0.6.1 is available as source and an official signed APK using the same signing certificate as 0.6.0.
+AtticusVPN Android Server 0.6.2 is available as source and an official signed APK using the same signing certificate as 0.6.1.
 
 ## Download AtticusVPN
 
-**Latest stable version: v0.6.1**
+**Latest stable version: v0.6.2**
 
-[![Download APK](https://img.shields.io/badge/Download-APK-green?logo=android)](https://github.com/zeejoy/AtticusVPN/releases/download/v.0.6.1/AtticusVPN-Server-v0.6.1.apk)
+[![Download APK](https://img.shields.io/badge/Download-APK-green?logo=android)](https://github.com/zeejoy/AtticusVPN/releases/download/v.0.6.2/AtticusVPN-Server-v0.6.2.apk)
 
-[View Release](https://github.com/zeejoy/AtticusVPN/releases/tag/v.0.6.1) · [Source Code](https://github.com/zeejoy/AtticusVPN/tree/v.0.6.1) · [Source ZIP](https://github.com/zeejoy/AtticusVPN/releases/download/v.0.6.1/AtticusVPN-Android-Server-v0.6.1-source.zip) · [SHA-256 checksums](https://github.com/zeejoy/AtticusVPN/releases/download/v.0.6.1/SHA256SUMS-v0.6.1.txt)
+[View Release](https://github.com/zeejoy/AtticusVPN/releases/tag/v.0.6.2) · [Source Code](https://github.com/zeejoy/AtticusVPN/tree/v.0.6.2) · [Source ZIP](https://github.com/zeejoy/AtticusVPN/releases/download/v.0.6.2/AtticusVPN-Android-Server-v0.6.2-source.zip) · [SHA-256 checksums](https://github.com/zeejoy/AtticusVPN/releases/download/v.0.6.2/SHA256SUMS-v0.6.2.txt)
 
 Requires **Android 7.0+ (API 24+)**. Remote access also requires public IPv6 and permitted inbound UDP; see the requirements and verification limits below.
 
@@ -23,6 +23,10 @@ Requires **Android 7.0+ (API 24+)**. Remote access also requires public IPv6 and
 - Android 7.0 or later (API 24+). Remote access requires a usable public IPv6 address, inbound UDP permitted by the network, and an IPv6-capable client network.
 
 DDNS success and the phone's own Internet connectivity do not prove remote VPN reachability. This is not a general IP router: ICMP/arbitrary IP forwarding and full IPv6 Internet tunneling are not supported or guaranteed. OEM background behavior, hardware Keystore recovery, sustained load, and carrier/public-network compatibility still require device testing. STABLE 0.6.0 does not implement an IKEv2/IPsec server or Atticus Link.
+
+## Changes in 0.6.2
+
+The signed app is named AtticusVPN (version code 22). The phone's HTTPS connectivity check uses IPv4 or IPv6. The test build passed launch, phone connectivity and service start/stop on MI MAX 3 (Android 10). Production upgrade, client handshake, forwarding and public IPv6 UDP remain unverified.
 
 ## Changes in 0.6.1
 
@@ -44,7 +48,7 @@ See the [Android Server README](./AtticusVPN-Android-Server/README.md), [native 
 
 ## Downloads and verification
 
-The [v.0.6.1 release page](https://github.com/zeejoy/AtticusVPN/releases/tag/v.0.6.1) provides the signed APK, source archives, and checksum file. APK SHA-256: `9f32cd22bebe98b556d31d6ee19a3dae6597fc7289c2cf884d1a8f7707c65488`.
+The [v.0.6.2 release page](https://github.com/zeejoy/AtticusVPN/releases/tag/v.0.6.2) provides the signed APK, source archives, and checksum file. APK SHA-256: `3732e336276bb2d2477be8bb4191ccda2df168473beb4959275b10a9fb2ce5a8`.
 
 ### 0.6.0 verification history
 

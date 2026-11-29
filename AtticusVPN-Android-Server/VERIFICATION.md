@@ -1,6 +1,6 @@
 # STABLE 0.6.0 正式版开发核验 · TianzeL
 
-> 历史记录：本文汇集 2026-10-17、11-02/03 和 11-05 的验证阶段；“当前修订”“未签名”“未上传”等表述仅指各段记录当时。最新正式 APK 发布状态、签名信息和有限真机升级测试范围，以 [GitHub v.0.6.0 Release](https://github.com/zeejoy/AtticusVPN/releases/tag/v.0.6.0) 和[发布渠道](docs/RELEASE-CHANNELS.md)为准。下列日期、测试数字、旧哈希、失败与未验证记录保留原文，本次文档维护未重跑这些测试。
+> 历史记录：本文汇集 2026-10-17、11-02/03 和 11-05 的验证阶段；“当前修订”“未签名”“未上传”等表述仅指各段记录当时。最新正式 APK 发布状态、签名信息和有限真机升级测试范围，以 [最新 GitHub Release](https://github.com/zeejoy/AtticusVPN/releases/latest) 和[发布渠道](docs/RELEASE-CHANNELS.md)为准。下列日期、测试数字、旧哈希、失败与未验证记录保留原文，本次文档维护未重跑这些测试。
 
 ## 当前修订：P1-20261103
 
